@@ -1,0 +1,18 @@
+# KiCad local state and backups
+*-backups/
+*.kicad_prl
+*.lck
+_autosave-*
+fp-info-cache
+~*
+
+# Python
+.venv/
+__pycache__/
+.easyeda_cache/
+
+# Firmware builds
+build/
+
+# Downloaded ST pin data
+.pin_cache/
